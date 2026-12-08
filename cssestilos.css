@@ -1,0 +1,150 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:#f4f6f9;
+    color:#131312;
+    padding:20px;
+}
+
+header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+header h1{
+    color:#0056b3;
+    margin-bottom:10px;
+}
+
+main{
+    max-width:1000px;
+    margin:auto;
+}
+
+.formulario-section,
+.lista-section{
+    background:rgb(219, 202, 218);
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.grupo{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:15px;
+}
+
+label{
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+input,
+select{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    background:#793787;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#78327d;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+th,
+td{
+    border:1px solid #ddd;
+    padding:10px;
+    text-align:center;
+}
+
+th{
+    background:#793787;
+    color:white;
+}
+
+.eliminar{
+    background:#dc3545;
+}
+
+.eliminar:hover{
+    background:#b02a37;
+}
+
+.total{
+    margin-top:20px;
+    text-align:right;
+}
+
+#mensaje{
+    margin-top:15px;
+    color:green;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    margin-top:20px;
+}
+
+@media(max-width:768px){
+
+    body{
+        padding:10px;
+    }
+
+    table{
+        font-size:14px;
+    }
+
+    th,
+    td{
+        padding:6px;
+    }
+
+}
+
+
+/* Adapatación para usar en celulares */
+@media (max-width: 480px){
+
+    h1{
+        font-size: 28px;
+    }
+
+    h2{
+        font-size: 24px;
+    }
+
+    input,
+    select,
+    button{
+        width: 100%;
+    }
+
+    button{
+        margin-top: 10px;
+    }
+
+}
